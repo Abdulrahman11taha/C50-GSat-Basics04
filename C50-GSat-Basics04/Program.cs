@@ -82,24 +82,35 @@
             #endregion
 
             #region Question 9 
-            static bool TryGetPrice(string title , out double price) 
+            //static bool TryGetPrice(string title , out double price) 
+            //{
+            //    if (title == "Clean Code") 
+            //    {
+            //        price = 25.5;
+            //        return true;
+            //    }
+            //    else
+            //    {
+            //        price = 0;
+            //        return false;
+            //    }
+            //}
+            //bool found = TryGetPrice("Clean Code", out double price);
+            //if (found) 
+            //{
+            //    Console.WriteLine(price);
+            //}
+            #endregion
+
+            #region Question 10
+            static void PrintBookInfo(string title , int pages = 300)
             {
-                if (title == "Clean Code") 
-                {
-                    price = 25.5;
-                    return true;
-                }
-                else
-                {
-                    price = 0;
-                    return false;
-                }
+                Console.WriteLine("Title: " + title);
+                Console.WriteLine("Pages: " + pages);
             }
-            bool found = TryGetPrice("Clean Code", out double price);
-            if (found) 
-            {
-                Console.WriteLine(price);
-            }
+            PrintBookInfo("Clean Code");
+            PrintBookInfo("Refactoring", 464);
+
             #endregion
         }
     }
