@@ -71,14 +71,35 @@
             #endregion
 
             #region Question 8
-            static void ReplaceArray(ref double[] prices)
-            {
-                prices = new double[] { 10.0, 12.5, 15.0 };
-            }
-            double[] prices = { 25.5, 40.0 };
-            ReplaceArray(ref prices);
-            Console.WriteLine(prices.Length);
+            //static void ReplaceArray(ref double[] prices)
+            //{
+            //    prices = new double[] { 10.0, 12.5, 15.0 };
+            //}
+            //double[] prices = { 25.5, 40.0 };
+            //ReplaceArray(ref prices);
+            //Console.WriteLine(prices.Length);
 
+            #endregion
+
+            #region Question 9 
+            static bool TryGetPrice(string title , out double price) 
+            {
+                if (title == "Clean Code") 
+                {
+                    price = 25.5;
+                    return true;
+                }
+                else
+                {
+                    price = 0;
+                    return false;
+                }
+            }
+            bool found = TryGetPrice("Clean Code", out double price);
+            if (found) 
+            {
+                Console.WriteLine(price);
+            }
             #endregion
         }
     }
