@@ -30,11 +30,22 @@
             #endregion
 
             #region Question 4
-            static void PrintBookTitle(string title) 
+            //static void PrintBookTitle(string title) 
+            //{
+            //    Console.WriteLine("Book title: " + title);
+            //}
+            //PrintBookTitle("Clean Code");
+            #endregion
+
+            #region Question 5
+            static void AddBonusPages(int pages)
             {
-                Console.WriteLine("Book title: " + title);
+                pages += 50;
             }
-            PrintBookTitle("Clean Code");
+            int pages = 400;
+            AddBonusPages(pages);
+            Console.WriteLine(pages);
+
             #endregion
         }
     }
