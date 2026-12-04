@@ -49,13 +49,24 @@
             #endregion
 
             #region Question 6
-            static void ApplyDiscount(double[] prices)
+            //static void ApplyDiscount(double[] prices)
+            //{
+            //    prices[0] -= 5;
+            //}
+            //double[] prices = { 25.5, 40.0 };
+            //ApplyDiscount(prices);
+            //Console.WriteLine(prices[0]);
+
+            #endregion
+
+            #region Question 7
+            static void AddBonusPagesByRef(ref int pages)
             {
-                prices[0] -= 5;
+                pages += 50;
             }
-            double[] prices = { 25.5, 40.0 };
-            ApplyDiscount(prices);
-            Console.WriteLine(prices[0]);
+            int pages = 400;
+            AddBonusPagesByRef(ref pages);
+            Console.WriteLine(pages);
 
             #endregion
         }
