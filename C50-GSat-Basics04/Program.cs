@@ -38,13 +38,24 @@
             #endregion
 
             #region Question 5
-            static void AddBonusPages(int pages)
+            //static void AddBonusPages(int pages)
+            //{
+            //    pages += 50;
+            //}
+            //int pages = 400;
+            //AddBonusPages(pages);
+            //Console.WriteLine(pages);
+
+            #endregion
+
+            #region Question 6
+            static void ApplyDiscount(double[] prices)
             {
-                pages += 50;
+                prices[0] -= 5;
             }
-            int pages = 400;
-            AddBonusPages(pages);
-            Console.WriteLine(pages);
+            double[] prices = { 25.5, 40.0 };
+            ApplyDiscount(prices);
+            Console.WriteLine(prices[0]);
 
             #endregion
         }
