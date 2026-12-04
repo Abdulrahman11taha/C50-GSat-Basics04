@@ -114,12 +114,23 @@
             #endregion
 
             #region Question 11
-            static void PrintBookInfo(string title, int pages = 300)
+            //static void PrintBookInfo(string title, int pages = 300)
+            //{
+            //    Console.WriteLine("Title: " + title);
+            //    Console.WriteLine("Pages: " + pages);
+            //}
+            //PrintBookInfo(pages: 464, title: "Clean Code");
+            #endregion
+
+            #region Question 12
+            static void PrintAllTitles(params string[] titles) 
             {
-                Console.WriteLine("Title: " + title);
-                Console.WriteLine("Pages: " + pages);
+                foreach (string title in titles) 
+                {
+                    Console.WriteLine(title);
+                }
             }
-            PrintBookInfo(pages: 464, title: "Clean Code");
+            PrintAllTitles("Clean Code", "The Pragmatic Programmer", "Refactoring");
             #endregion
         }
     }
