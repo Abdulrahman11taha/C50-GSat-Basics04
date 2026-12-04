@@ -22,11 +22,19 @@
             #endregion
 
             #region Question 3
-            static void PrintWelcomMessage()
+            //static void PrintWelcomMessage()
+            //{
+            //    Console.WriteLine("Welcom to the library!");
+            //}
+            //PrintWelcomMessage();
+            #endregion
+
+            #region Question 4
+            static void PrintBookTitle(string title) 
             {
-                Console.WriteLine("Welcom to the library!");
+                Console.WriteLine("Book title: " + title);
             }
-            PrintWelcomMessage();
+            PrintBookTitle("Clean Code");
             #endregion
         }
     }
