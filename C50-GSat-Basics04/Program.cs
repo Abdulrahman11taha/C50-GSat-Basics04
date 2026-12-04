@@ -11,14 +11,22 @@
 
             #region Question 2
 
-            int[,] shelfCopies =
+            //int[,] shelfCopies =
+            //{
+            //  { 3, 5 },
+            //  { 1, 4 }
+            //};
+
+            //Console.WriteLine(shelfCopies[1, 0]);
+
+            #endregion
+
+            #region Question 3
+            static void PrintWelcomMessage()
             {
-              { 3, 5 },
-              { 1, 4 }
-            };
-
-            Console.WriteLine(shelfCopies[1, 0]);
-
+                Console.WriteLine("Welcom to the library!");
+            }
+            PrintWelcomMessage();
             #endregion
         }
     }
